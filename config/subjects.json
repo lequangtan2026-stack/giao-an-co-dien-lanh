@@ -1,0 +1,46 @@
+{
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Lạnh Công Nghiệp",
+      "code": "LCN",
+      "hours": 120,
+      "description": "Công nghệ lạnh ứng dụng trong công nghiệp"
+    },
+    {
+      "id": 2,
+      "name": "Điều Hòa Không Khí",
+      "code": "DHKK",
+      "hours": 100,
+      "description": "Hệ thống điều hòa không khí dân dụng và công nghiệp"
+    },
+    {
+      "id": 3,
+      "name": "Lắp Ráp Máy Lạnh",
+      "code": "LRML",
+      "hours": 80,
+      "description": "Kỹ thuật lắp ráp và kiểm tra máy lạnh"
+    },
+    {
+      "id": 4,
+      "name": "Bảo Trì Sửa Chữa",
+      "code": "BTSC",
+      "hours": 90,
+      "description": "Bảo trì định kỳ và sửa chữa các hỏng hóc"
+    },
+    {
+      "id": 5,
+      "name": "Điều Khiển Tự Động",
+      "code": "DKTA",
+      "hours": 70,
+      "description": "Hệ thống điều khiển tự động cho máy lạnh"
+    },
+    {
+      "id": 6,
+      "name": "An Toàn Lao Động",
+      "code": "ATLD",
+      "hours": 40,
+      "description": "Quy tắc an toàn khi làm việc với chất lạnh"
+    }
+  ]
+}
